@@ -604,9 +604,11 @@ h2(doc, "Consent for publication")
 body(doc, "Not applicable.", indent=False)
 h2(doc, "Availability of data and code")
 body(doc, "The arm-level table and the fitting, robustness, design and "
-          "escalation-prototype scripts used for this analysis are archived "
-          "with the manuscript. Individual-level trial data remain the "
-          "property of the trial sponsors and were not accessed.", indent=False)
+          "escalation-prototype scripts, together with the result JSONs used "
+          "to reproduce all reported values, are archived at "
+          "https://github.com/Benjaminotuya1/aria-exposure-response-identifiability. "
+          "Individual-level trial data remain the property of the trial "
+          "sponsors and were not accessed.", indent=False)
 h2(doc, "Funding")
 body(doc, "No specific funding was received for this work.", indent=False)
 h2(doc, "Competing interests")
@@ -942,8 +944,10 @@ body(doc, "ARIA-E; amyloid-related imaging abnormalities; lecanemab; "
 h1(doc, "Declarations")
 bullet(doc, "Funding: none.")
 bullet(doc, "Competing interests: none declared.")
-bullet(doc, "Data availability: arm-level table and analysis scripts archived "
-            "with the manuscript; no individual-level trial data accessed.")
+bullet(doc, "Data availability: arm-level table, analysis scripts and result "
+            "JSONs archived at "
+            "https://github.com/Benjaminotuya1/aria-exposure-response-identifiability; "
+            "no individual-level trial data accessed.")
 doc.save(OUT / "00_Title_Page.docx")
 print("title page saved")
 
@@ -954,14 +958,16 @@ doc = new_doc()
 p = doc.add_paragraph()
 r = p.add_run("Editorial Office")
 _set_run(r, bold=True)
-body(doc, "[Target journal]")
+body(doc, "Journal of Pharmacokinetics and Pharmacodynamics")
 doc.add_paragraph()
 body(doc, "Dear Editor,")
 body(doc,
-     "I am pleased to submit our original manuscript entitled “Threshold and "
+     "I am pleased to submit my original manuscript entitled “Threshold and "
      "Smooth Exposure-Response Models Are Observationally Equivalent for "
      "Antibody-Related ARIA-E: A Pooled Identifiability and Design Analysis” "
-     "for consideration.")
+     "for consideration. The work addresses the journal’s remit in "
+     "pharmacometrics, exposure-response modelling and model-based clinical "
+     "trial design.")
 body(doc,
      "Anti-amyloid antibody exposure-response is often described as either "
      "a sharp threshold or a smooth saturating rise, but the clinical "
@@ -973,15 +979,15 @@ body(doc,
      "beta-binomial model, leave-one-arm-out refitting and a flexible "
      "reference family.")
 body(doc,
-     "The work’s main contributions are threefold. First, we show that the "
+     "The work’s main contributions are threefold. First, I show that the "
      "threshold and smooth curves agree to within 1.6 percentage points over "
      "the studied range, and that neither fit criterion favors one mechanism "
      "over the other; the transition sharpness is not identifiable from "
-     "aggregate arm data. Second, we report the quantities that are "
+     "aggregate arm data. Second, I report the quantities that are "
      "identifiable—background risk, ceiling, midpoint, and a 2.54-fold "
      "per-mg/kg potency ratio between the antibodies—together with the "
      "pooling warning that an ε4-enriched arm, included without a carrier "
-     "covariate, reverses model selection. Third, we provide a T-optimal "
+     "covariate, reverses model selection. Third, I provide a T-optimal "
      "design analysis showing that a discriminating study must bracket "
      "approximately 17 mg/kg equivalent with on the order of 5,600 patients, "
      "and that the existing literature is roughly ten-fold short at the doses "
@@ -991,7 +997,9 @@ body(doc,
      "published elsewhere, and is not under consideration elsewhere. The "
      "author declares no competing interests and no specific funding. All "
      "inputs are published, de-identified arm-level aggregates; no "
-     "individual-level patient data were accessed.")
+     "individual-level patient data were accessed. The arm-level table, "
+     "analysis scripts and result JSONs are archived at "
+     "https://github.com/Benjaminotuya1/aria-exposure-response-identifiability.")
 body(doc, "I thank you for your consideration and look forward to your reply.")
 doc.add_paragraph()
 body(doc, "Sincerely,", indent=False)
