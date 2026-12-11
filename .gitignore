@@ -1,0 +1,13 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Generated submission documents (manuscript text stays in the author's
+# manuscript folder; this archive holds code, arm-level data, result JSONs
+# and figures)
+006_manuscript/*.docx
+006_manuscript/figures/
+
+# OneDrive / editor leftovers
+~$*
+Thumbs.db

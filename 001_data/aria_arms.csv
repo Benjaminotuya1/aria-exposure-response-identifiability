@@ -1,0 +1,27 @@
+drug,trial,arm,dose_mg_kg,interval_wk,genotype,n,events,source,note
+lecanemab,Study201,placebo,0,2,all,245,2,vanDyck2021,
+lecanemab,Study201,2.5 q2w,2.5,2,all,52,1,vanDyck2021,
+lecanemab,Study201,5 q4w,5,4,all,51,1,vanDyck2021,
+lecanemab,Study201,5 q2w,5,2,all,92,3,vanDyck2021,
+lecanemab,Study201,10 q4w,10,4,all,253,25,vanDyck2021,
+lecanemab,Study201,10 q2w,10,2,all,161,16,vanDyck2021,
+lecanemab,Study201,10 q2w,10,2,homozygote,10,5,eisai2022,
+lecanemab,Study201,10 q2w,10,2,heterozygote,39,2,eisai2022,
+lecanemab,Study201,10 q2w,10,2,noncarrier,112,9,eisai2022,
+lecanemab,Study201,10 q4w,10,4,homozygote,14,1,vanDyck2021,
+lecanemab,Study201,10 q4w,10,4,noncarrier,28,2,vanDyck2021,
+aducanumab,PRIME,1 mg/kg,1,4,all,31,1,biogen2016,
+aducanumab,PRIME,3 mg/kg,3,4,all,32,2,biogen2016,
+aducanumab,PRIME,6 mg/kg,6,4,all,30,11,biogen2016,
+aducanumab,PRIME,10 mg/kg,10,4,all,32,13,biogen2016,
+aducanumab,PRIME,6 mg/kg,6,4,carrier,21,9,biogen2016,carrier stratum
+aducanumab,PRIME,10 mg/kg,10,4,carrier,20,11,biogen2016,carrier stratum
+aducanumab,PRIME,titration to 10,10,4,carrier,23,8,biogen2016,carrier only cohort
+aducanumab,EMERGE_ENGAGE,placebo,0,4,all,1076,29,salloway2021,
+aducanumab,EMERGE_ENGAGE,3 mg/kg,3,4,carrier,756,223,salloway2021,entirely carriers by design so not pooled with mixed arms
+aducanumab,EMERGE_ENGAGE,6 mg/kg,6,4,all,392,83,salloway2021,
+aducanumab,EMERGE_ENGAGE,10 mg/kg,10,4,all,1029,362,salloway2021,
+aducanumab,EMERGE_ENGAGE,10 mg/kg,10,4,noncarrier,355,72,salloway2021,
+aducanumab,EMERGE_ENGAGE,10 mg/kg,10,4,carrier,674,290,salloway2021,
+aducanumab,EMERGE_ENGAGE,10 mg/kg,10,4,homozygote,159,105,salloway2021,
+aducanumab,EMERGE_ENGAGE,10 mg/kg,10,4,heterozygote,515,185,salloway2021,

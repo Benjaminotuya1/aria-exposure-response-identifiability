@@ -1,0 +1,95 @@
+{
+  "lam_crit": 7.848860509326199,
+  "potency": 2.543237506267787,
+  "hill": [
+    0.023304885948835334,
+    0.3860803129499955,
+    14.74554508358319,
+    3.5742145985427145,
+    -0.933437878173132
+  ],
+  "percol_capped": [
+    0.023501897743995522,
+    0.36444295463852777,
+    0.007852729869747369,
+    3.7076448596669542,
+    1.8558024742815877,
+    -0.977865320985853
+  ],
+  "single_point_designs": [
+    {
+      "ceiling": 10.0,
+      "optimal_dose": 4.400000000000004,
+      "info_per_patient": 0.000428814654715397,
+      "n_total_for_80pct": 18303.620044271724
+    },
+    {
+      "ceiling": 15.0,
+      "optimal_dose": 14.950000000000014,
+      "info_per_patient": 0.0011493950193177808,
+      "n_total_for_80pct": 6828.688464288684
+    },
+    {
+      "ceiling": 20.0,
+      "optimal_dose": 16.900000000000013,
+      "info_per_patient": 0.0014121812146168844,
+      "n_total_for_80pct": 5557.969776177446
+    },
+    {
+      "ceiling": 25.0,
+      "optimal_dose": 16.900000000000013,
+      "info_per_patient": 0.0014121812146168844,
+      "n_total_for_80pct": 5557.969776177446
+    },
+    {
+      "ceiling": 40.0,
+      "optimal_dose": 16.900000000000013,
+      "info_per_patient": 0.0014121812146168844,
+      "n_total_for_80pct": 5557.969776177446
+    }
+  ],
+  "three_point_designs": [
+    {
+      "ceiling": 10.0,
+      "k": 3,
+      "doses": [
+        4.0,
+        4.5,
+        5.0
+      ],
+      "info_per_patient": 0.00037643260988652643,
+      "n_total_for_80pct": 20850.639140143026
+    },
+    {
+      "ceiling": 20.0,
+      "k": 3,
+      "doses": [
+        16.5,
+        17.0,
+        17.5
+      ],
+      "info_per_patient": 0.001401199053903679,
+      "n_total_for_80pct": 5601.5314080177395
+    },
+    {
+      "ceiling": 25.0,
+      "k": 3,
+      "doses": [
+        16.5,
+        17.0,
+        17.5
+      ],
+      "info_per_patient": 0.001401199053903679,
+      "n_total_for_80pct": 5601.5314080177395
+    }
+  ],
+  "observed_design": {
+    "n_total": 3476.0,
+    "noncentrality_achieved": 0.7962440247265427,
+    "noncentrality_needed": 7.848860509326199,
+    "shortfall_factor": 9.857355616604803,
+    "power_implied": 0.14501199122599723,
+    "n_needed_same_placement": 34264.1681233183
+  },
+  "reading": "n_total_for_80pct assumes the two models are fitted with their parameters known. Estimating them costs more, so these counts are floors. The design comparison, not the exact count, is the point: the information per patient is maximised where the two curves diverge, and that dose rises with the ceiling imposed."
+}

@@ -1,0 +1,10 @@
+AIC weights: {'linear': 0.166, 'hill': 0.299, 'percol': 0.294, 'percol_capped': 0.114, 'logitquad': 0.127}
+hill_vs_percol_within_15   max|dp|=0.032 at 7.6 mg/kg, n/arm=598
+hill_vs_capped_within_15   max|dp|=0.014 at 15.0 mg/kg, n/arm=13504
+hill_vs_capped_within_20   max|dp|=0.016 at 17.4 mg/kg, n/arm=11234
+hill_vs_capped_within_40   max|dp|=0.016 at 17.4 mg/kg, n/arm=11234
+literature (0.8/2/3.3/5/10, n=120)     hill 2.00 percol 0.00
+bracket 9-13, four arms                hill 1.99 percol 0.01
+best-case at the divergence dose       hill 2.00 percol 0.00
+high dose 18 mg/kg                     hill 2.00 percol 0.00
+saved C:\Users\otuya\OneDrive\Documents\001_manuscrip writing\011_ARIA_mechanism\003_results\equivalence.json

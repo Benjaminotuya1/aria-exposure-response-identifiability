@@ -1,0 +1,80 @@
+{
+  "seed": 20261209,
+  "config_A_mixed_only": {
+    "n_arms": 13,
+    "n_subjects": 3476,
+    "n_events": 549,
+    "fits": {
+      "linear": {
+        "nll": 1231.4209868686494,
+        "k": 3,
+        "aic": 2468.8419737372988,
+        "akaike_weight": 0.16645721848410566
+      },
+      "hill": {
+        "nll": 1228.835423987252,
+        "k": 5,
+        "aic": 2467.670847974504,
+        "akaike_weight": 0.2989574369022437
+      },
+      "percol": {
+        "nll": 1228.8522252130174,
+        "k": 5,
+        "aic": 2467.704450426035,
+        "akaike_weight": 0.29397654522053507
+      },
+      "percol_capped": {
+        "nll": 1228.7992798689652,
+        "k": 6,
+        "aic": 2469.5985597379304,
+        "akaike_weight": 0.11402814798285214
+      },
+      "logitquad": {
+        "nll": 1230.6948455334445,
+        "k": 4,
+        "aic": 2469.389691066889,
+        "akaike_weight": 0.12658065141026342
+      }
+    },
+    "ranked_first": "hill"
+  },
+  "config_B_mixed_plus_allcarrier_3mgkg": {
+    "n_arms": 14,
+    "n_subjects": 4232,
+    "n_events": 772,
+    "fits": {
+      "linear": {
+        "nll": 1756.2856504104388,
+        "k": 3,
+        "aic": 3518.5713008208777,
+        "akaike_weight": 2.399029000434176e-23
+      },
+      "hill": {
+        "nll": 1704.7038164842565,
+        "k": 5,
+        "aic": 3419.407632968513,
+        "akaike_weight": 0.08187520015855039
+      },
+      "percol": {
+        "nll": 1703.0519511063465,
+        "k": 5,
+        "aic": 3416.103902212693,
+        "akaike_weight": 0.4271185103597424
+      },
+      "percol_capped": {
+        "nll": 1701.9130485006112,
+        "k": 6,
+        "aic": 3415.8260970012225,
+        "akaike_weight": 0.49076437384896054
+      },
+      "logitquad": {
+        "nll": 1711.528178861517,
+        "k": 4,
+        "aic": 3431.056357723034,
+        "akaike_weight": 0.00024191563274655824
+      }
+    },
+    "ranked_first": "percol_capped"
+  },
+  "note": "Configuration B adds the EMERGE/ENGAGE 3 mg/kg arm, which enrolled e4 carriers by design. Weight changes are reported for the same fair family set; no carrier covariate is modelled in either configuration."
+}
