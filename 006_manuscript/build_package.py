@@ -260,7 +260,7 @@ h2(doc, "2.1 Data and arm selection")
 body(doc,
      "Arm-level ARIA-E counts were assembled from three sources: the "
      "lecanemab Study 201 phase 2 core trial [1], the aducanumab PRIME "
-     "phase 1b study, and the pooled EMERGE/ENGAGE phase 3 trials [4]. "
+     "phase 1b study [36], and the pooled EMERGE/ENGAGE phase 3 trials [4]. "
      "Each arm was recorded with antibody, dose in mg/kg, dosing interval, "
      "genotype stratum, sample size and number of ARIA-E events. The primary "
      "pooled fit used the 13 mixed-genotype (‘all’) arms, which together "
@@ -541,8 +541,8 @@ body(doc,
 body(doc,
      "The escalation literature is the other beneficiary of this audit. "
      "Clinical titration has been motivated by the observation that "
-     "carriers escalated gradually in PRIME showed lower ARIA-E than those "
-     "fixed at the same dose; in the pooled arm data the titrated carrier "
+     "carriers who were escalated gradually in PRIME [37] showed lower "
+     "ARIA-E than those fixed at the same dose; in the pooled arm data the titrated carrier "
      "cohort reported 8/23 (34.8%) against 11/20 (55.0%) in the fixed-dose "
      "carrier stratum (Fisher p = 0.23), a contrast that is large in "
      "direction but not statistically resolved in these small strata. An "
@@ -576,10 +576,10 @@ bullet(doc, "The escalation MDP is a prototype. Its cumulative-exposure "
             "memory failed the PRIME calibration; step-size-dependent risk "
             "is the identified extension but has not been implemented or "
             "validated against individual-level data.")
-bullet(doc, "Arm-level counts for the PRIME study are reproduced from the "
-            "sponsor’s phase 1b report; the primary peer-reviewed reference "
-            "should be verified against the clinical study report before "
-            "submission.")
+bullet(doc, "PRIME arm-level counts are aggregated from the published "
+            "phase 1b report [36] and the long-term extension [37]; "
+            "individual-level event timing, escalation step and MRI "
+            "severity were not available.")
 
 h1(doc, "6. Conclusions")
 body(doc,
@@ -650,7 +650,7 @@ refs = [
     "use recommendations. J Prev Alzheimers Dis. 2023;10(3):362-377. "
     "doi:10.14283/jpad.2023.30",
     "Rabinovici GD, Selkoe DJ, Schindler SE, et al. Donanemab: appropriate "
-    "use recommendations. J Prev Alzheimers Dis. 2025;12:100150. "
+    "use recommendations. J Prev Alzheimers Dis. 2025;12(5):100150. "
     "doi:10.1016/j.tjpad.2025.100150",
     "Honig LS, Barakos J, Dhadda S, et al. ARIA in patients treated with "
     "lecanemab (BAN2401) in a phase 2 study in early Alzheimer’s disease. "
@@ -683,7 +683,7 @@ refs = [
     "doi:10.1038/s41582-019-0281-2",
     "Revesz T, Ghiso J, Lashley T, et al. Cerebral amyloid angiopathies: a "
     "pathologic, biochemical, and genetic view. J Neuropathol Exp Neurol. "
-    "2003;62(9):885-898.",
+    "2003;62(9):885-898. doi:10.1093/jnen/62.9.885",
     "Carare RO, Bernardes-Silva M, Newman TA, et al. Solutes, but not "
     "cells, drain from the brain parenchyma along basement membranes of "
     "capillaries and arteries: significance for cerebral amyloid angiopathy "
@@ -732,11 +732,11 @@ refs = [
     "2010;41(10 Suppl):S103-S106. doi:10.1161/STROKEAHA.110.595181",
     "Haller S, Vernooij MW, Kuijer JPA, et al. Cerebral microbleeds: imaging "
     "and clinical significance. Radiology. 2018;287(1):11-28. "
-    "doi:10.1148/radiol.20170803",
+    "doi:10.1148/radiol.2018170803",
     "Brenowitz WD, Nelson PT, Besser LM, et al. Cerebral amyloid "
     "angiopathy and its co-occurrence with Alzheimer’s disease and other "
-    "cerebrovascular neuropathologic changes. Neurobiol Aging. 2015. "
-    "doi:10.1016/j.neurobiolaging.2015.06.028",
+    "cerebrovascular neuropathologic changes. Neurobiol Aging. "
+    "2015;36(10):2702-2708. doi:10.1016/j.neurobiolaging.2015.06.028",
     "Pizzo ME, Plowey ED, Khoury N, et al. Transferrin receptor-targeted "
     "anti-amyloid antibody enhances brain delivery and mitigates ARIA. "
     "Science. 2025;389(6760):eads3204. doi:10.1126/science.ads3204",
@@ -746,6 +746,13 @@ refs = [
     "Otuya BG. The metabolic buffer: identifying structural thresholds in "
     "Alzheimer’s disease using XGBoost survival analysis. J Alzheimers Dis. "
     "2026. doi:10.1177/13872877261511897",
+    "Sevigny J, Chiao P, Bussière T, et al. The antibody aducanumab reduces "
+    "Aβ plaques in Alzheimer’s disease. Nature. 2016;537(7618):50-56. "
+    "doi:10.1038/nature19323",
+    "Chen T, O’Gorman J, Castrillo-Viguera C, et al. Results from the "
+    "long-term extension of PRIME: a randomized Phase 1b trial of aducanumab. "
+    "Alzheimers Dement. 2024;20(5):3406-3415. "
+    "doi:10.1002/alz.13755",
 ]
 for i, ref in enumerate(refs, 1):
     p = doc.add_paragraph()
@@ -780,7 +787,7 @@ caption(doc, "Arms marked ‘all’ form the 13-arm primary fit. Genotype-stratu
               "arms and the EMERGE/ENGAGE 3 mg/kg all-carrier arm are excluded "
               "from the primary fit and used only as checks. Source codes: "
               "vanDyck2021 = lecanemab Study 201 core; salloway2021 = "
-              "EMERGE/ENGAGE; biogen2016 = PRIME phase 1b sponsor report; "
+              "EMERGE/ENGAGE; biogen2016 = PRIME phase 1b report [36,37]; "
               "eisai2022 = sponsor exposure-response stratification.")
 
 h1(doc, "S1. Candidate model equations")
